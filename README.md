@@ -66,5 +66,3 @@ python-habit-tracker/
 - Export history to CSV
 - Unit tests with `pytest`
 
-## License
-MIT
